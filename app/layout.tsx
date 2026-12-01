@@ -21,9 +21,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Fatahillah Aditya M. — Automation Engineer & Video Editor',
+  title: 'Fatahillah Aditya M. — Full-Stack Developer, Designer & Industrial Engineer',
   description:
-    'Fatahillah Aditya M. is an automation engineering graduate from Universitas Diponegoro with hands-on CNC and SolidWorks experience, an IT support and networking background, and over two years of video editing and videography work.',
+    'Fatahillah Aditya M. is a full-stack web developer and visual designer from Semarang, Indonesia, with a master\'s in industrial engineering and management, experience in Laravel, Next.js, and Python computer vision, and over two years of video and motion work.',
   generator: 'v0.app',
 }
 
