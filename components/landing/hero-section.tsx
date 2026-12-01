@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { AnimatedSphere } from "./animated-sphere";
 
-const words = ["automate", "machine", "optimise", "connect", "film"];
+const words = ["build", "design", "automate", "optimise", "connect", "film"];
 
 export function HeroSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -56,7 +56,7 @@ export function HeroSection() {
         >
           <span className="inline-flex items-center gap-3 text-sm font-mono text-muted-foreground">
             <span className="w-8 h-px bg-foreground/30" />
-            Automation &amp; Industrial Engineer — Semarang, ID
+            Developer, Designer &amp; Industrial Engineer — Semarang, ID
           </span>
         </div>
 
@@ -95,10 +95,11 @@ export function HeroSection() {
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
             }`}
           >
-            I&apos;m Fatahillah — an automation engineer with a master&apos;s in
-            industrial engineering and management. I work across CNC machining and
-            SolidWorks, production systems and line balancing, IT support and
-            networking, and video editing.
+            I&apos;m Fatahillah — a full-stack web developer and visual designer
+            with a master&apos;s in industrial engineering and management. I build
+            web apps with Laravel, Next.js, and Python, design for screen and
+            video, and bring a production-floor background in CNC, SolidWorks,
+            and line balancing.
           </p>
 
           <div

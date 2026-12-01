@@ -12,12 +12,11 @@ type TimelineItem = {
 
 const experience: TimelineItem[] = [
   {
-    role: "Industrial Engineering",
+    role: "Senior Industrial Engineering Staff",
     organization: "PT. Fukuryo Indonesia",
-    period: "Jun 2023 — Present",
-    // TODO: ganti dengan tanggung jawab kamu yang sebenarnya
+    period: "Nov 2022 — Present",
     description:
-      "Analysing production processes and work-station cycle times, balancing lines, and driving efficiency improvements on the factory floor.",
+      "Line balancing and time study that raised line efficiency by 25% (+20 pcs/hour), a Finished Goods area redesign that added about 35–40% capacity, bilingual SOPs, and process videos for operator training.",
   },
   {
     role: "Mechanical Engineer — Internship",
@@ -39,12 +38,11 @@ const education: TimelineItem[] = [
   {
     role: "M.Eng. Industrial Engineering and Management — GPA 3.83 / 4.00",
     organization: "Universitas Diponegoro",
-    period: "Jan 2024 — Aug 2026",
+    period: "Oct 2023 — Aug 2026",
     description:
       "Graduate programme covering production systems, operations research, quality engineering, and engineering management.",
-    // TODO: ganti dengan judul & ringkasan tesis kamu yang sebenarnya
     thesis:
-      "Thesis — Computer Vision-Based Line Balancing: a vision system that measures work-station cycle times from video footage and redistributes tasks across stations to reduce bottlenecks and idle time on the production line.",
+      "Thesis — Adaptive Line Balancing Optimization and Computer Vision-Based Bottleneck Detection Considering Operator Performance Variability: a vision system that measures work-station cycle times from video and redistributes tasks across stations.",
   },
   {
     role: "Automation Engineering — GPA 3.52 / 4.00",
